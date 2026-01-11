@@ -1,0 +1,45 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+table {
+  margin: auto;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 10px;
+}
+
+#scoreDisplay {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#rateDisplay {
+  font-size: 16px;
+  color: #555;
+}
+
+tr:first-child {
+  background-color: #f0f8ff;
+  font-weight: bold;
+}
+
+#commentary {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-top: 10px;
+  text-align: left;
+  font-family: monospace;
+}

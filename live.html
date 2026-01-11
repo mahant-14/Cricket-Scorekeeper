@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Match</title>
+  <link rel="stylesheet" href="live.css">
+</head>
+<body>
+  <h2 id="scoreDisplay"></h2>
+  <h3 id="rateDisplay"></h3>
+
+  <table>
+    <tr><th>Batter</th><th>R</th><th>B</th><th>4s</th><th>6s</th></tr>
+    <tr id="strikeRow"></tr>
+    <tr id="nonStrikeRow"></tr>
+  </table>
+
+  <h3 id="bowler"></h3>
+
+  <div class="buttons">
+    <button onclick="addRuns(0)">0</button>
+    <button onclick="addRuns(1)">1</button>
+    <button onclick="addRuns(2)">2</button>
+    <button onclick="addRuns(3)">3</button>
+    <button onclick="addRuns(4)">4</button>
+    <button onclick="addRuns(6)">6</button>
+    <button onclick="addWide()">Wide</button>
+    <button onclick="addNoBall()">No Ball</button>
+    <button onclick="addWicket()">Wicket</button>
+    <input id="runoutRuns" type="number" min="0" max="3" placeholder="Runs before RO">
+    <button onclick="addRunOut()">Run Out</button>
+  </div>
+
+  <h3>Commentary</h3>
+  <div id="commentary"></div>
+
+  <button onclick="location.href='scorecard.html'">Scorecard</button>
+
+  <script src="score.js"></script>
+</body>
+</html>

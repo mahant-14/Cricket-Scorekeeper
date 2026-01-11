@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Match Setup</title>
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Howzatt! Match Setup</h2>
+
+    <input id="team1" placeholder="Team 1 Name" oninput="updateTossOptions()">
+    <input id="team2" placeholder="Team 2 Name" oninput="updateTossOptions()">
+
+    <input
+      id="overs"
+      type="number"
+      min="1"
+      max="20"
+      placeholder="Number of Overs"
+    />
+
+    <select id="tossWinner">
+      <option value="">Select Toss Winner</option>
+    </select>
+
+    <select id="tossDecision">
+      <option value="bat">Bat</option>
+      <option value="bowl">Bowl</option>
+    </select>
+
+    <button onclick="startMatch()">Start Match</button>
+  </div>
+
+  <script src="score.js"></script>
+</body>
+</html>
